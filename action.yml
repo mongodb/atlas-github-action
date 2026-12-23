@@ -70,7 +70,7 @@ runs:
 
     - name: Find latest tag
       if: -z "${{ inputs.version }}"
-      uses: oprypin/find-latest-tag@v1
+      uses: oprypin/find-latest-tag@6957ac556fa6d349727ecabfcaaf9f8e5ee37124 # v1.1.3
       id: find-latest-tag
       with:
         repository: mongodb/mongodb-atlas-cli
@@ -90,7 +90,7 @@ runs:
 
     - name: Download release
       id: download-release
-      uses: robinraju/release-downloader@v1.13
+      uses: robinraju/release-downloader@28fc21f50d76778e7023361aa1f863e717d3d56f # v1.13
       with:
         repository: mongodb/mongodb-atlas-cli
         tag: ${{ steps.determine-tag.outputs.cli-tag }}
